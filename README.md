@@ -1,1 +1,1 @@
-# reddit-trend-monitor
+Monitors trending tech topics for YouTube content research
